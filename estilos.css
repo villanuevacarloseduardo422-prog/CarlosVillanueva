@@ -11,6 +11,12 @@ body {
   @media (max-width: 600px) {
   nav a {
     display: block;
+    @media (max-width: 400px) {
+  header {
+    padding: 0.5rem;
+  }
+}
+    
   }
 }
 }
